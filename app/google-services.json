@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "520854948569",
+    "project_id": "brightjot",
+    "storage_bucket": "brightjot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520854948569:android:b10c7344a8f470a00d4cc8",
+        "android_client_info": {
+          "package_name": "com.example.brightjot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV2UUGa47HFG2mBHhBiAdzPyM44PMyW78"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" >
+
+    <item
+        android:id="@+id/map_normal"
+        android:title="Setting"
+        app:showAsAction="never"
+        />
+
+    <item
+        android:id="@+id/map_satellite"
+        android:title="Setting"
+        app:showAsAction="never"
+        />
+    <item
+        android:id="@+id/map_terrain"
+        android:title="Setting"
+        app:showAsAction="never"
+        />
+    <item
+        android:id="@+id/map_hybrid"
+        android:title="Setting"
+        app:showAsAction="never"
+        />
+    <item
+        android:id="@+id/map_none"
+        android:title="Setting"
+        app:showAsAction="never"
+        />
+
+
+
+</menu>
